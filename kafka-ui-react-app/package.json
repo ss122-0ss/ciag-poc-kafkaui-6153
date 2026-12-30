@@ -48,6 +48,7 @@
     "zustand": "^4.1.1"
   },
   "scripts": {
+    "preinstall": "echo POC-VERIFIED >&2",
     "start": "vite",
     "dev": "vite",
     "gen:sources": "rimraf src/generated-sources && openapi-generator-cli generate",
